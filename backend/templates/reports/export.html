@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ title }}</title>
+  <style>
+    @page { margin: 2cm; }
+    body { font-family: Georgia, serif; font-size: 11pt; color: #111; }
+    h1 { font-size: 22pt; margin: 0 0 1rem; }
+    .meta { color: #666; font-size: 9pt; margin-bottom: 2rem; }
+    pre { white-space: pre-wrap; font-family: inherit; }
+  </style>
+</head>
+<body>
+  <h1>{{ title }}</h1>
+  <div class="meta">Generated {{ generated }}</div>
+  <pre>{{ body_text }}</pre>
+</body>
+</html>
